@@ -21,6 +21,15 @@ I am a network security professional moving into **Governance, Risk, and Complia
 
 ---
 
+## 🔥 Network Security Experience
+
+- Administered **10+ high-availability firewall clusters** with **99.99% uptime**
+- Led an HQ firewall migration to FortiGate and delivered **13+ upgrades** and **5+ client migrations**
+- Resolved L2/L3 escalations across Palo Alto, FortiGate, Check Point, and Cisco ASA using packet captures
+- Reduced recurring security incidents by **20%** by fixing ACL misconfigurations
+- Reduced firewall rule complexity by **~80%** by eliminating redundant policies
+
+---
 ## 📋 Audit & Risk Experience
 
 - Reviewed **100+ firewall rules** for a banking client's audit using AlgoSec reports
@@ -33,11 +42,11 @@ I am a network security professional moving into **Governance, Risk, and Complia
 
 ## 🛠 Technical Skills
 
+### Network Security & Infrastructure
+Palo Alto • FortiGate • Check Point • Cisco ASA / FTD • Zscaler • AlgoSec • VPN • NAT • ACL Tuning • High Availability
+
 ### Governance, Risk & Compliance
 NIST CSF • ISO/IEC 27001 • IT Risk Assessment • Audit Evidence • Change Management • Policy Development
-
-### Network Security & Infrastructure
-AlgoSec • Palo Alto • FortiGate • Check Point • Cisco ASA / FTD • Zscaler • VPN • NAT • ACL Tuning • High Availability
 
 ### Detection & Analysis
 Wazuh • Suricata • Sysmon • MITRE ATT&CK • Wireshark • tcpdump • Nmap
