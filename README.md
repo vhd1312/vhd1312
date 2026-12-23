@@ -1,6 +1,6 @@
 ## Hi, I'm Varuni Desai 👋
 
-🔒 IT Risk & GRC Analyst | Network Security | Audit Support | NIST CSF | ISO 27001
+🔒 Network Security | IT Risk & GRC | Firewall Operations | Audit Support | NIST CSF | ISO 27001
 
 ![NIST CSF](https://img.shields.io/badge/NIST-CSF-blue?style=flat-square)
 ![ISO 27001](https://img.shields.io/badge/ISO%2FIEC-27001-darkgreen?style=flat-square)
