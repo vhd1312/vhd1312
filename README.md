@@ -55,9 +55,9 @@ Python (log parsing) • PowerShell • Linux • Windows • VMware • pfSense
 - Wrote **7 custom Wazuh detection rules** with real-time email alerts
 
 ### 🔹 [GRC-Information-Security-Portfolio](https://github.com/vhd1312/GRC-Information-Security-Portfolio)  (In Progress)
-- Building an ISMS for a **fictional** financial services company
-- Completed the business context, ISMS objectives, and implementation roadmap
-- Next: risk register, Statement of Applicability, and security policies
+- Building an ISO/IEC 27001:2022-aligned ISMS for a **fictional** payment processing company
+- Drafted the company profile: business services, governance structure, security roles, and 12 business processes
+- Next: ISMS scope, risk register, and Statement of Applicability
 
 ---
 
