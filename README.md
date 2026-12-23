@@ -54,7 +54,7 @@ Python (log parsing) • PowerShell • Linux • Windows • VMware • pfSense
 - Simulated **4 MITRE ATT&CK techniques** (T1046, T1110.001, T1548, T1059.001) and detected all 4
 - Wrote **7 custom Wazuh detection rules** with real-time email alerts
 
-### 🔹 Simulated ISO/IEC 27001:2022 ISMS (In Progress)
+### 🔹 [GRC-Information-Security-Portfolio](https://github.com/vhd1312/GRC-Information-Security-Portfolio)  (In Progress)
 - Building an ISMS for a **fictional** financial services company
 - Completed the business context, ISMS objectives, and implementation roadmap
 - Next: risk register, Statement of Applicability, and security policies
