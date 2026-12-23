@@ -63,9 +63,9 @@ Python (log parsing) • PowerShell • Linux • Windows • VMware • pfSense
 
 ## 🔎 What I'm Currently Doing
 
-- Seeking full-time roles in **GRC, IT Risk, IT Audit, and Security Compliance**
+- Seeking full-time roles in **Network Security, IT Risk, GRC, and Security Compliance**
 - Volunteering as a cybersecurity analyst for a nonprofit
-- Open to connecting with GRC professionals and recruiters
+- Open to connecting with recruiters and professionals in network security and GRC
 
 ---
 
